@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Método Frutas Virais - Crie Conteúdo Sem Aparecer</title>
+
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1461155655398115');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none" 
+src="https://www.facebook.com/tr?id=1461155655398115&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#0d0d0d; color:#f5f5f5; line-height:1.6;}
+.container {max-width:800px; margin:0 auto; padding:0 20px;}
+
+.urgency-bar {background:#1a1a1a; color:#888; text-align:center; padding:10px; font-size:13px; border-bottom:1px solid #333;}
+
+.hero {background:#141414; padding:30px 0; text-align:center;}
+
+/* 4 BOLINHAS COM FOTOS DOS PERSONAGENS */
+.character-showcase {display:flex; justify-content:center; gap:12px; margin:20px 0; flex-wrap:wrap;}
+.character-img {width:70px; height:70px; border-radius:50%; border:2px solid #d4af37; object-fit:cover; box-shadow:0 0 10px rgba(212,175,55,0.3);}
+
+h1 {font-size:24px; margin-bottom:8px; color:#fff; font-weight:600;}
+.subheadline {font-size:14px; color:#888; margin-bottom:20px;}
+
+.btn {display:inline-block; background:#d4af37; color:#0d0d0d; padding:14px 30px; text-decoration:none; font-weight:600; font-size:14px; border-radius:6px; transition:all 0.3s; border:none; cursor:pointer;}
+.btn:hover {background:#c4a030;}
+
+.section {padding:30px 0;}
+.section-dark {background:#141414;}
+.section-darker {background:#0f0f0f;}
+.section-title {font-size:18px; text-align:center; margin-bottom:25px; color:#fff; font-weight:500;}
+
+/* PREÇO */
+.price-section {background:#1a1a1a; padding:30px 20px; border-radius:10px; text-align:center; border:1px solid #333; margin:20px 0;}
+.old-price {font-size:16px; text-decoration:line-through; color:#666;}
+.new-price {font-size:32px; color:#d4af37; font-weight:700; margin:5px 0;}
+.installment {font-size:13px; color:#888; margin-bottom:15px;}
+
+/* PROVAS SOCIAIS - MENORES */
+.proof-section {background:#0a0a0a; padding:30px 0;}
+.proof-grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:15px;}
+.proof-item {background:#141414; border-radius:8px; padding:15px; border:1px solid #222; text-align:center;}
+.proof-img-small {width:100%; max-width:180px; border-radius:6px; border:1px solid #333; margin:0 auto 10px; display:block;}
+.proof-text {font-size:13px; color:#aaa; font-style:italic; line-height:1.5; margin-bottom:8px;}
+.proof-autor {font-size:11px; color:#666;}
+
+.benefits-list {list-style:none; margin:15px 0;}
+.benefits-list li {padding:10px 0; border-bottom:1px solid #222; display:flex; align-items:center; gap:8px; color:#999; font-size:14px;}
+.benefits-list li:before {content:"✓"; color:#d4af37; font-weight:bold;}
+
+.faq-item {background:#141414; margin:10px 0; padding:15px; border-radius:8px; border:1px solid #222;}
+.faq-question {font-weight:600; color:#d4af37; margin-bottom:6px; font-size:14px;}
+.faq-item p {color:#888; font-size:13px;}
+
+/* SELOS DE SEGURANÇA */
+.security-section {background:#0a0a0a; padding:30px 0; text-align:center;}
+.security-badges {display:flex; justify-content:center; gap:25px; margin:20px 0; flex-wrap:wrap;}
+.security-badge {display:flex; flex-direction:column; align-items:center; gap:5px;}
+.security-icon {font-size:30px;}
+.security-text {font-size:11px; color:#777; max-width:100px;}
+.pagamento-icons {display:flex; justify-content:center; gap:15px; margin:15px 0; flex-wrap:wrap; font-size:25px;}
+
+/* WHATSAPP FLUTUANTE NO CANTO */
+.whatsapp-float {position:fixed; bottom:20px; right:20px; z-index:1000;}
+.whatsapp-float a {display:flex; align-items:center; justify-content:center; width:55px; height:55px; background:#25d366; border-radius:50%; text-decoration:none; box-shadow:0 4px 15px rgba(37,211,102,0.4); transition:all 0.3s;}
+.whatsapp-float a:hover {transform:scale(1.1); box-shadow:0 6px 20px rgba(37,211,102,0.6);}
+.whatsapp-icon {font-size:28px;}
+
+.cta-final {background:#1a1a1a; padding:40px 0; text-align:center; border-top:1px solid #333;}
+.footer {background:#0a0a0a; padding:25px 0; text-align:center; color:#444; font-size:11px;}
+.footer-links {display:flex; justify-content:center; gap:15px; margin:10px 0; flex-wrap:wrap;}
+.footer-links a {color:#666; text-decoration:none; font-size:11px;}
+.kiwify-secure {margin-top:15px; padding-top:15px; border-top:1px solid #222;}
+.kiwify-text {color:#888; font-size:12px; display:flex; align-items:center; justify-content:center; gap:8px;}
+.kiwify-logo {color:#00c853; font-weight:600;}
+
+@media (max-width:600px){
+h1{font-size:20px;}
+.new-price{font-size:26px;}
+.character-img{width:60px;height:60px;}
+.proof-grid{grid-template-columns:1fr;}
+.whatsapp-float{bottom:15px; right:15px;}
+.whatsapp-float a{width:50px;height:50px;}
+.whatsapp-icon{font-size:24px;}
+}
+</style>
+</head>
+<body>
+
+<div class="urgency-bar">
+Acesso imediato • Suporte 24h
+</div>
+
+<!-- Hero -->
+<div class="hero">
+<div class="container">
+
+<!-- 4 BOLINHAS COM FOTOS DOS PERSONAGENS -->
+<div class="character-showcase">
+<img src="https://i.postimg.cc/Gt0d0Ys0/Screenshot-20260406-204320-Tik-Tok.jpg" alt="Tomate" class="character-img">
+<img src="https://i.postimg.cc/Gt0d0Ys0/Screenshot-20260406-204320-Tik-Tok.jpg" alt="Abacate" class="character-img">
+<img src="https://i.postimg.cc/kGtZmpPt/Screenshot-20260406-120242-Instagram.jpg" alt="Moranguinho" class="character-img">
+<img src="https://i.postimg.cc/kGtZmpPt/Screenshot-20260406-120242-Instagram.jpg" alt="Bananão" class="character-img">
+</div>
+
+<h1>Aprenda a Criar Vídeos Virais com Frutas Falantes</h1>
+<p class="subheadline">Método simples para criar conteúdo sem aparecer na câmera</p>
+
+<a href="https://pay.kiwify.com.br/vdCXjFD?afid=bi4i5nOL" class="btn">Acessar o Método</a>
+
+</div>
+</div>
+
+<!-- Sobre -->
+<div class="section section-dark">
+<div class="container">
+<h2 class="section-title">O Que Você Vai Aprender</h2>
+<ul class="benefits-list">
+<li>Como criar vídeos de frutas falantes passo a passo</li>
+<li>Ferramentas gratuitas para edição e narração</li>
+<li>Estratégias de crescimento orgânico no TikTok</li>
+<li>Como monetizar seu conteúdo</li>
+<li>Criação de múltiplos perfis para escalar</li>
+</ul>
+</div>
+</div>
+
+<!-- Preço -->
+<div class="section section-darker">
+<div class="container">
+<div class="price-section">
+<p class="old-price">De R$ 120,00</p>
+<p class="new-price">R$ 36,90</p>
+<p class="installment">ou 12x de R$ 3,08 no cartão</p>
+<a href="https://pay.kiwify.com.br/vdCXjFD?afid=bi4i5nOL" class="btn">Comprar Agora</a>
+<p style="margin-top:12px; font-size:11px; color:#666;">Acesso imediato</p>
+</div>
+</div>
+</div>
+
+<!-- PROVAS SOCIAIS - MENORES -->
+<div class="proof-section">
+<div class="container">
+<h2 class="section-title">O Que Dizem Nossos Alunos</h2>
+
+<div class="proof-grid">
+<div class="proof-item">
+<img src="https://i.postimg.cc/d3nHRcFp/a392af50-8a11-453a-89cd-e760467b5f14.jpg" alt="Prova 1" class="proof-img-small">
+<p class="proof-text">"Método simples demais! Comecei na semana passada."</p>
+<p class="proof-autor">— Lucas M.</p>
+</div>
+
+<div class="proof-item">
+<img src="https://i.postimg.cc/rwHHYTrS/fac9d069-3a9a-4238-a0fd-569607ba7b34.jpg" alt="Prova 2" class="proof-img-small">
+<p class="proof-text">"Já é minha renda extra fixa. Recomendo!"</p>
+<p class="proof-autor">— Ana C.</p>
+</div>
+
+<div class="proof-item">
+<img src="https://i.postimg.cc/FK221vFm/26e2832f-9319-481d-9869-2c462852c9f8.jpg" alt="Prova 3" class="proof-img-small">
+<p class="proof-text">"Trabalho 30 minutos por dia. Muito bom!"</p>
+<p class="proof-autor">— Carlos E.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- SELOS DE SEGURANÇA -->
+<div class="security-section">
+<div class="container">
+
+<h2 class="section-title">Compra Segura</h2>
+
+<div class="security-badges">
+<div class="security-badge">
+<div class="security-icon">🔒</div>
+<div class="security-text">SSL</div>
+</div>
+<div class="security-badge">
+<div class="security-icon">🛡️</div>
+<div class="security-text">Protegido</div>
+</div>
+<div class="security-badge">
+<div class="security-icon">✓</div>
+<div class="security-text">Kiwify</div>
+</div>
+</div>
+
+<div class="pagamento-icons">
+<span>💳</span>
+<span>⚡</span>
+<span>📄</span>
+</div>
+
+</div>
+</div>
+
+<!-- FAQ -->
+<div class="section section-dark">
+<div class="container">
+<h2 class="section-title">Dúvidas Frequentes</h2>
+
+<div class="faq-item">
+<div class="faq-question">Preciso aparecer nos vídeos?</div>
+<p>Não. O método utiliza personagens animados.</p>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Funciona no celular?</div>
+<p>Sim. Todas as ferramentas funcionam em smartphones.</p>
+</div>
+
+<div class="faq-item">
+<div class="faq-question">Quanto tempo tenho acesso?</div>
+<p>Acesso vitalício ao conteúdo.</p>
+</div>
+
+</div>
+</div>
+
+<!-- CTA Final -->
+<div class="cta-final">
+<div class="container">
+<h2 style="font-size:20px; margin-bottom:15px; color:#fff;">Garanta Seu Acesso</h2>
+<a href="https://pay.kiwify.com.br/vdCXjFD?afid=bi4i5nOL" class="btn" style="font-size:16px; padding:16px 35px;">Comprar por R$ 36,90 →</a>
+<p style="margin-top:15px; font-size:12px; color:#666;">🔒 Pagamento seguro</p>
+</div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+<div class="container">
+<p>© 2026 Método Frutas Virais</p>
+<div class="footer-links">
+<a href="#">Termos</a>
+<a href="#">Privacidade</a>
+</div>
+<div class="kiwify-secure">
+<p class="kiwify-text">
+<span>🔒</span> Pagamento seguro pela <span class="kiwify-logo">Kiwify</span>
+</p>
+</div>
+</div>
+</div>
+
+<!-- WHATSAPP FLUTUANTE NO CANTO -->
+<div class="whatsapp-float">
+<a href="https://wa.link/ptw699" target="_blank" title="Suporte WhatsApp">
+<span class="whatsapp-icon">💬</span>
+</a>
+</div>
+
+</body>
+</html>
